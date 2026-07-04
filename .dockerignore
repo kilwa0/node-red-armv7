@@ -1,0 +1,9 @@
+.git
+.gitignore
+.github
+README.md
+LICENSE
+node_modules
+npm-debug.log
+*.tar
+*.tar.xz

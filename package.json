@@ -1,0 +1,8 @@
+{
+  "name": "node-red-armv7",
+  "private": true,
+  "description": "Node-RED 5 container image for linux/arm/v7, built from source on Debian slim.",
+  "dependencies": {
+    "node-red": "5.0.0"
+  }
+}
